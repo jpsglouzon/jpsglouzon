@@ -9,7 +9,7 @@
 - My work reflects that **mix of research and applied AI**. On the research side, I develop computational methods for RNA structure-function modeling and therapeutic design, including **[DMFE model](https://github.com/jpsglouzon/denoising_mfe)**, a deep multimodal framework for denoising and energy-based RNA secondary structure prediction. On the applied side, I build machine learning solutions by combining predictive modeling, NLP, cloud technologies, and web development. Projects include **[Researchout](https://researchout.com)**, an academic search engine with over 100,000 researcher profiles, and **[Présence](https://presence-emo.web.app)**, a web application for managing school daycare services.
 
 - 👨‍💻 Selected Projects:
-  - [On the most popular programming languages in Bioinformatics](https://github.com/jpsglouzon/bio-lang-race)  : 
+  - [On the most popular programming languages in Bioinformatics](https://github.com/jpsglouzon/bio-lang-race)
   - [DMFE](https://github.com/jpsglouzon/denoising_mfe): Deep multimodal framework for RNA secondary structure prediction and sequence discovery
   - [Researchout](https://researchout.com): AI-powered academic search engine connecting students with researchers around the world
   - [Structurexplor](https://mlrna.shinyapps.io/structurexplor-master/): Web application for biological sequence and structural analysis
