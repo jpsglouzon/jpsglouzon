@@ -8,12 +8,13 @@
 
 - My work reflects that **mix of research and applied AI**. On the research side, I develop computational methods for RNA structure-function modeling and therapeutic design, including **[DMFE model](https://github.com/jpsglouzon/denoising_mfe)**, a deep multimodal framework for denoising and energy-based RNA secondary structure prediction. On the applied side, I build machine learning solutions by combining predictive modeling, NLP, cloud technologies, and web development. Projects include **[Researchout](https://researchout.com)**, an academic search engine with over 100,000 researcher profiles, and **[Présence](https://presence-emo.web.app)**, a web application for managing school daycare services.
 
-- 👨‍💻 Selected Projects:
+- 👨‍💻 Projects:
   - [On the most popular programming languages in Bioinformatics](https://github.com/jpsglouzon/bio-lang-race)
   - [DMFE](https://github.com/jpsglouzon/denoising_mfe): Deep multimodal framework for RNA secondary structure prediction and sequence discovery
   - [Researchout](https://researchout.com): AI-powered academic search engine connecting students with researchers around the world
   - [Structurexplor](https://mlrna.shinyapps.io/structurexplor-master/): Web application for biological sequence and structural analysis
   - [Framework for Data Science and Business Innovation](https://trello.com/templates/project-management/tableau-du-canevas-du-mod%C3%A8le-d%27affaire-%28business-model-canvas%29-vXDLqb2l): Business Model Canvas implementation shared by more than 4,000 times
+  - [How household spending changed](https://dollarscope.web.app/?lang=en) 
 
 -  :mortar_board: [Research publications](https://scholar.google.com/citations?user=vagYZRoAAAAJ&hl=en) & [Patents](https://patentscope.wipo.int/search/en/result.jsf?query=FP%3A%28glouzon%29&sortBy=-score)
 
